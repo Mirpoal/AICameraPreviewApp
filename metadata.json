@@ -1,0 +1,6 @@
+{
+  "name": "SmartCamera",
+  "description": "Rockchip RV1126B 嵌入式边缘智能相机离线局域网控制端（Web + Android Capacitor 7）",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
